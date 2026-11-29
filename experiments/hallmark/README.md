@@ -64,3 +64,11 @@ It visits only the existing public EzSeller homepage in fresh contexts with the 
     node --test experiments/hallmark/action-trial-pilot.mjs
 
 See portfolio-loop-20261129.json for source references, measured evidence and native capture HOLD. Native capture on the installed AiSCent Mac build showed a real onboarding dialog, but AX exposed only menu items and the Get Started intent could not be grounded. Do not use a window screenshot alone as evidence of native action success. Obtain fresh, correct-build, window-scoped AX proof before editing or grading the app.
+
+## Second portfolio feedback cycle: ClaimFix, EzSeller and native readiness
+
+The ClaimFix source candidate in PR #42 was tested on M1. A direct link to the existing free-key form raised first-viewport action visibility from 1/17 to 17/17. Both versions reached the existing form using keyboard navigation and passed 17/17 existing responsive/Axe checks. The candidate's exact committed HTML matches the tested SHA-256; no signup, payment or PHI submission. Treat this as source-bound design evidence, not production deployment or conversion lift.
+
+A separate exact-origin/path/method acquisition-event classification experiment on EzSeller reduced unexplained blocked requests from one to zero on three sampled widths while preserving zero completed writes. Unknown writes still fail closed. Do not generalize this suppression to other hosts or POST routes. No production audit policy change has been committed: the source-specific GitHubResearch/Fabric gate remains incomplete.
+
+For native work, record the installed binary/build, actual window screenshot and native post-action witness separately. An installed AiSCent build from November 4 displayed the onboarding sheet, but both generic AX and the existing AiSCent witness failed to ground its controls; a coordinate action did not advance the observed screen. Do not attribute this failure to the later source navigation fix. The iOS device tool interpreter was repaired and USB discovery is healthy but no device is attached; the simulator runtime is unavailable. Do not start Xcode builds below the host disk safety floor. See portfolio-feedback-claimfix-native-20261129.json.

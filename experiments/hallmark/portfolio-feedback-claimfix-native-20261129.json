@@ -1,0 +1,275 @@
+{
+  "schema": "smat.interface-lab.portfolio-feedback.v1",
+  "date": "2026-11-29",
+  "interfaceBaseline": "9177daa70e27d044c68b9a5f2441497c88cb9aa2",
+  "claimfix": {
+    "baseline": "77769405297f32657c00d0b0fc35b1f29bc468de",
+    "candidate": "dd16f7768893cdad36ec1fa64d682dd44ef926fc",
+    "pr": "https://github.com/jabbertones-cloud/claimfix-mcp/pull/42",
+    "sourcePath": "storefront/pages/index.html",
+    "taskRawSha256": "2ef34d4bbaa5605020065030c2fc09ae54550ddc94f3391e0404f0a37375718a",
+    "cases": [
+      {
+        "name": "baseline",
+        "sourceSha256": "d1ff785e6872c775c62e8b00566e56c4248963e23aa555e4201aa3cda6e10984",
+        "firstViewport": 1,
+        "viewports": 17,
+        "minActionHeight": 20,
+        "formReached": 17,
+        "protectedContentPreserved": true
+      },
+      {
+        "name": "candidate",
+        "sourceSha256": "4cbe744ecd384f82b959c0d11d9f99c17cdf4e07abfca145a3d6c57b4bb2403e",
+        "firstViewport": 17,
+        "viewports": 17,
+        "minActionHeight": 50.09375,
+        "formReached": 17,
+        "protectedContentPreserved": true
+      }
+    ],
+    "browser": {
+      "before": {
+        "status": "PASS_AUTOMATED_ONLY",
+        "viewports": 17,
+        "fail": 0,
+        "hold": 0,
+        "overflow": 0,
+        "axe": 0,
+        "rawSha256": "0205943a94638883050b95d7324301acf87c6568cd6ffcab7aaecbef90df034d",
+        "screenshotSha256": [
+          "6e3bc94eb187718ad28acf73f9fc33354db21b13c109aec1f931676479f87d75",
+          "ce67b16d0672eae21a148753470fc1b64b15be37e9a1e00c5ec4bec748dd5c07",
+          "ff96b2b5590090748a637a2fa9d068f4e13dd045c78a321bd777021ff5d390df",
+          "28835d339111dc856a098b867ec25bd7aa577bce84c37695a126dbf9d31f1c0b",
+          "3b77783d6301f0957c6954dec8d9304f8372d431edd41215aadba62fc58a1f31",
+          "d38b0fb2dcf86e8f4df5d3b5b3522a94e9a73c0b7f83efc145f0df49ef02edf6",
+          "3920480460aacea67d37bdeb4f6b1d2ceae9561580fa77889836fbc1a02ac8b4",
+          "ecdc31283a726375d01b7a57b61e70c11a302dce0472e3116b014820e8d859cf",
+          "e89f4db1e18819e27d6b5fc180f0a319c2cbfe87668a9b4339f595f5a85aa1f6",
+          "0be1abd567e1d061e8125512147085bdbb3f48d3e085122cf857214752914376",
+          "5c5e61e1b14c98f2531ad6ccceb8b85e911a9287f3adc548206081100c3fd3be",
+          "a616a9af5c2a690df9ed4f496803b4811b88bd699856644dd21deef530937ca1",
+          "b4b9d5981d65256fc9d199d5e4f5b923532f5445983db6d491fce0379edc5271",
+          "062f92fd8e639dd99add30c2b4fdf1f2c6f36ed1754a7f992a689c864dbb4be7",
+          "03d2f3db7fc45bd24a85ad5b981598fc70bc3ae3350c30a95a151b16992dc071",
+          "717822f063a1262b463a7a547b0e412f5e3f39c82261a18a97568b23bc0690a1",
+          "4862d30c65611acdd5ba7e7361448955721464fbbfc391c96057459975f027e6"
+        ]
+      },
+      "after": {
+        "status": "PASS_AUTOMATED_ONLY",
+        "viewports": 17,
+        "fail": 0,
+        "hold": 0,
+        "overflow": 0,
+        "axe": 0,
+        "rawSha256": "92e895cc2fd440f61d22fa4d194fb94ef048205ba141a69195e9dd0312eb2fd7",
+        "screenshotSha256": [
+          "10ce3bd9bb4fe169a96d06b16a636a4178572d4e354e3a31a3f2ca43f7ade5aa",
+          "f2cf5c39d2b5ee37f84ed567fe7470e609b996e20a5f143f0a1b578833577791",
+          "3d70f4a1ff6904f9ef059deacd3e3b2db12e4e29ffc1fc0917f058f187e85b04",
+          "9b063ca8a844562c6ade06b3b9df2da3f404c4ca40a41e35c8148aa45ef3f3db",
+          "8231af31674ebf27ed42c8b2d596078b10ad8d15098a22524f8622f8bfb329ac",
+          "4435746cb754b573fe16ec0e7997ddc3ed5fe0a743ce01127f96e63dcd0f1fa3",
+          "3906e9460e9e56683f1ad3659676fb00adf5c4027236bbda44cdf6506fa2a050",
+          "3e8ebacb8b8b4fdc41c3e739723c04a10a0273150f761f8f3594fadb44c11786",
+          "cf832ac15166f4326062964e288b247cb5ae9da74aa5fb35fdb33a9251adb325",
+          "47743ea99b5bc85175d93456e34686ebf71b12a075bf908efb4bc334579c5dde",
+          "f3c5a5631290dc582f28d143a485f67f26d1cad835372cba935b51337ddf200b",
+          "b59e7c99f4cc897424b824d1dc26d0a62811f845391df4784b5b1e7fe58e3ad5",
+          "249ba5632ed19c6b0fe0f630f9b93ccafb666042a0b8b6b63b4196c438aae20d",
+          "1b6c7e5c101560a8a443986c19e882648bad7416efac3143d651bf1069d45aa6",
+          "6b59b0a163ab347d07747bb0fbcef5fb6590513243132cf0ce151bab7249915a",
+          "c21cc11cb862533cb67f871bf670ca65a262cd8273fc09b4e295945ed1065dc7",
+          "0c6cca73fe4a2020d79ef2a6290ac18fe55d747da2f090ca1979d5b3c1f4ea39"
+        ]
+      }
+    },
+    "static": {
+      "before": {
+        "fails": 14,
+        "reflex": 1,
+        "warns": 4,
+        "waived": 0,
+        "rejected": 0,
+        "answered": 0,
+        "dismissed": 0,
+        "notes": 0,
+        "files": 1,
+        "render": "off"
+      },
+      "after": {
+        "fails": 2,
+        "reflex": 2,
+        "warns": 3,
+        "waived": 0,
+        "rejected": 0,
+        "answered": 0,
+        "dismissed": 0,
+        "notes": 0,
+        "files": 1,
+        "render": "off"
+      }
+    },
+    "limits": [
+      "Local source comparison; no actual signup submission, human conversion test, production change or workerd release smoke."
+    ]
+  },
+  "ezseller": {
+    "source": "6428d0bd60106d52c6d9b9bd238a568cf998e660",
+    "rawSha256": "cde711f81c089de14f98a8e16f3e61f881fa569ca3301a46a2a37ad1d7dc7f2f",
+    "experiment": {
+      "vectors": 9,
+      "routeChecks": [
+        {
+          "expectedTelemetry": true,
+          "aborted": true,
+          "continued": false
+        },
+        {
+          "expectedTelemetry": false,
+          "aborted": true,
+          "continued": false
+        },
+        {
+          "expectedTelemetry": false,
+          "aborted": true,
+          "continued": false
+        },
+        {
+          "expectedTelemetry": false,
+          "aborted": true,
+          "continued": false
+        },
+        {
+          "expectedTelemetry": false,
+          "aborted": true,
+          "continued": false
+        },
+        {
+          "expectedTelemetry": false,
+          "aborted": true,
+          "continued": false
+        },
+        {
+          "expectedTelemetry": false,
+          "aborted": true,
+          "continued": false
+        },
+        {
+          "expectedTelemetry": false,
+          "aborted": true,
+          "continued": false
+        }
+      ],
+      "comparisons": [
+        {
+          "name": "baseline",
+          "cells": [
+            {
+              "width": 320,
+              "height": 568,
+              "httpStatus": 200,
+              "blocked": 1,
+              "telemetry": 1,
+              "finishedWrites": 0,
+              "failedAcquisition": 1,
+              "heading": "Find what Amazon owes you. Know why your sales moved."
+            },
+            {
+              "width": 390,
+              "height": 844,
+              "httpStatus": 200,
+              "blocked": 1,
+              "telemetry": 1,
+              "finishedWrites": 0,
+              "failedAcquisition": 1,
+              "heading": "Find what Amazon owes you. Know why your sales moved."
+            },
+            {
+              "width": 1440,
+              "height": 900,
+              "httpStatus": 200,
+              "blocked": 1,
+              "telemetry": 1,
+              "finishedWrites": 0,
+              "failedAcquisition": 1,
+              "heading": "Find what Amazon owes you. Know why your sales moved."
+            }
+          ]
+        },
+        {
+          "name": "candidate",
+          "cells": [
+            {
+              "width": 320,
+              "height": 568,
+              "httpStatus": 200,
+              "blocked": 0,
+              "telemetry": 2,
+              "finishedWrites": 0,
+              "failedAcquisition": 1,
+              "heading": "Find what Amazon owes you. Know why your sales moved."
+            },
+            {
+              "width": 390,
+              "height": 844,
+              "httpStatus": 200,
+              "blocked": 0,
+              "telemetry": 2,
+              "finishedWrites": 0,
+              "failedAcquisition": 1,
+              "heading": "Find what Amazon owes you. Know why your sales moved."
+            },
+            {
+              "width": 1440,
+              "height": 900,
+              "httpStatus": 200,
+              "blocked": 0,
+              "telemetry": 2,
+              "finishedWrites": 0,
+              "failedAcquisition": 1,
+              "heading": "Find what Amazon owes you. Know why your sales moved."
+            }
+          ]
+        }
+      ],
+      "scope": "local proposed policy, no production change"
+    },
+    "classification": "Source-proven acquisition analytics may be counted separately when the exact HTTPS origin, POST method, path, no query/fragment/userinfo and operator allowlist match. Every write is still aborted.",
+    "status": "LOCAL_CANDIDATE_ONLY",
+    "fabricJob": "852ac110-3d07-4a61-a2b0-a87dc119a7a3",
+    "researchGap": "Fabric target candidate count zero and source resolution timed out; GitHubResearch retrieved unrelated patterns. No production policy edit."
+  },
+  "native": {
+    "app": "AiSCent",
+    "bundleId": "com.smatdesign.localizeshots",
+    "installedVersion": "1.3.2",
+    "installedBuild": "202611040001",
+    "sourceNavigationFix": "https://github.com/jabbertones-cloud/LocalizeShots/pull/425",
+    "sourceFixMain": "5ba4fb1b1897c3aebd4ae55c918d848522fc5d80",
+    "observations": [
+      "Installed Mac app displayed first-run onboarding in actual window capture.",
+      "Generic accessibility snapshot returned application/menu nodes, no window controls.",
+      "Existing AiSCent witness initially failed because ApplicationServices Python module was absent; isolated dependency installation enabled calls but still returned AXApplication roots under AXWindows and timed out on target anchors.",
+      "Intent-based target resolution failed; one visually grounded click was delivered, but after-image remained unchanged. No native task completion.",
+      "M1 pymobiledevice3 11.33.1 interpreter link was broken; restored using existing arm64 Python 3.12.15, old link retained, pip check and USB enumeration pass. USB enumeration returned zero devices. Wi-Fi tunnel not running. No available simulator runtime.",
+      "M1 maintenance health disk emergency, free 11.72 GiB; no new native builds or signing changes."
+    ],
+    "status": "HOLD",
+    "notVerified": [
+      "current source binary identity",
+      "native accessibility",
+      "post-action navigation",
+      "iOS device or simulator build",
+      "TestFlight"
+    ]
+  },
+  "release": {
+    "interface": "HOLD: existing provenance and target research gaps",
+    "claimfix": "draft source candidate; no merge or deploy",
+    "cashcrop": "PR #287 still draft",
+    "humanConversion": "NOT_MEASURED"
+  }
+}
