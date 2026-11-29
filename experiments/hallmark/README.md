@@ -82,3 +82,9 @@ The live English questionnaire reproduced existing aiscent-help-site issue #75: 
     node experiments/hallmark/aiscent-result-pilot.mjs
 
 See aiscent-feedback-20261129.json for measured evidence, research limits and the precise source correction proposal. Do not certify production routing, localized behavior, saved-result email links or customer outcomes from this DOM trial. Source implementation and release remain HOLD until target-specific evidence, actual product build and locale/analytics/email regression checks are available.
+
+## Actual product runtime follow-up
+
+PR aiscent-help-site #84 is now an actual source-built candidate, not the earlier DOM experiment. The scoped English hero passed 17/17 viewport trials; 16 submitted/rejected questionnaire cases across en/fr/ja/ar passed against the built source and existing saved-result payload policy, with all POST requests intercepted. ClaimFix PR #42 passed the exact-head local workerd storefront smoke using its own lockfile. See product-runtime-feedback-20261129.json for the source identities, exact results, and release limitations.
+
+Use the original AiSCent pilot with `--require-correct-routing` to require the observed live result counts to match the customer scenario. It exits nonzero if the unmodified live site fails, even when the local DOM trial succeeds. This is a read-only release witness, not a deployment or proof of email delivery. Do not confuse a source-built candidate or local workerd run with production.

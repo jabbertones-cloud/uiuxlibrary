@@ -46,8 +46,11 @@ try {
       for (const key of ['heading','advice','disclaimer','emailForm']) assert.deepEqual(after[key], before[key]);
       assert.deepEqual(after.links, scenario.rejection ? before.links : before.links.filter(([,href]) => href !== '/apple-rejected-my-app'));
       assert.equal(writes, 0);
-      return { scenario: scenario.id, observedGuideCount: beforeCount, localCandidateGuideCount: afterCount, protectedContent: true, writes, blocked };
+      return { scenario: scenario.id, expectedGuideCount: scenario.rejection ? 1 : 0, observedGuideCount: beforeCount, observedStatus: beforeCount === (scenario.rejection ? 1 : 0) ? 'MATCH' : 'MISMATCH', localCandidateGuideCount: afterCount, protectedContent: true, writes, blocked };
     } finally { await context.close(); }
   }));
-  console.log(JSON.stringify({ scope: 'live read-only observation plus local DOM-only comparison', results }, null, 2));
+  const observedPass = results.every(r => r.observedStatus === 'MATCH');
+  console.log(JSON.stringify({ scope: 'live read-only observation plus local DOM-only comparison', observedStatus: observedPass ? 'MATCH' : 'MISMATCH', localCandidateStatus: 'DOM_TRIAL_ONLY', results }, null, 2));
+  // Strict release readback must reflect the unmodified live page, not the DOM experiment.
+  if (process.argv.includes('--require-correct-routing') && !observedPass) process.exitCode = 1;
 } finally { await browser.close(); }
