@@ -1,0 +1,372 @@
+{
+  "schema": "smat.interface-lab.product-runtime-feedback.v1",
+  "date": "2026-11-29",
+  "scope": "Verified local candidate builds; no production deployment",
+  "aiscent": {
+    "repository": "jabbertones-cloud/aiscent-help-site",
+    "pr": 84,
+    "base": "a3296b8867808f3a8f969cbbc9b896c00ce1249b",
+    "head": "e3e94ad07b6f6182fbf45e8259242542aeac28c8",
+    "priorIssue": 75,
+    "rawBrowserProofSha256": "12c57a9de7e3cf70da1922e5a9a72513676947afd45c53813dd62cbea2d9c14c",
+    "buildJob": "89836c90-55de-4d11-b57c-6a44d8fd5eaa",
+    "finalBrowserJob": "2dffb1b4-2f1e-4819-b323-f9ef868a6aef",
+    "pushJob": "e703f335-98b2-4993-a97d-4ffa2152bd99",
+    "checks": [
+      "exact-lock npm ci",
+      "npm test",
+      "tsc --noEmit",
+      "ECC pre-push lint/build/test"
+    ],
+    "proof": {
+      "scope": "final actual production build; local browser, simulated response and direct existing server payload policy; no network POST forwarded",
+      "rows": [
+        {
+          "width": 320,
+          "height": 568,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 360,
+          "height": 800,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 280,
+          "height": 780,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 375,
+          "height": 812,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 414,
+          "height": 896,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 600,
+          "height": 960,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 820,
+          "height": 1180,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 1024,
+          "height": 1366,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 1180,
+          "height": 820,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 1366,
+          "height": 1024,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "first": true,
+          "trial": true,
+          "overflow": false
+        }
+      ],
+      "cases": [
+        {
+          "locale": "en",
+          "scenario": "waiting-no",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "en",
+          "scenario": "rejection",
+          "guideCount": 1,
+          "expected": 1,
+          "resultUrl": "https://aiscentmcp.com/apple-rejected-my-app",
+          "stage": "rejected",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "en",
+          "scenario": "waiting-unsure",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "en",
+          "scenario": "waiting-yes",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "fr",
+          "scenario": "rejection",
+          "guideCount": 1,
+          "expected": 1,
+          "resultUrl": "https://aiscentmcp.com/fr/apple-rejected-my-app",
+          "stage": "rejected",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "fr",
+          "scenario": "waiting-yes",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/fr/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "fr",
+          "scenario": "waiting-no",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/fr/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "fr",
+          "scenario": "waiting-unsure",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/fr/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "ja",
+          "scenario": "waiting-no",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/ja/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "ja",
+          "scenario": "rejection",
+          "guideCount": 1,
+          "expected": 1,
+          "resultUrl": "https://aiscentmcp.com/ja/apple-rejected-my-app",
+          "stage": "rejected",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "ja",
+          "scenario": "waiting-yes",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/ja/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "ja",
+          "scenario": "waiting-unsure",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/ja/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "ar",
+          "scenario": "waiting-unsure",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/ar/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "ar",
+          "scenario": "waiting-yes",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/ar/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "ar",
+          "scenario": "waiting-no",
+          "guideCount": 0,
+          "expected": 0,
+          "resultUrl": "https://aiscentmcp.com/ar/launch-check",
+          "stage": "submitted",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        },
+        {
+          "locale": "ar",
+          "scenario": "rejection",
+          "guideCount": 1,
+          "expected": 1,
+          "resultUrl": "https://aiscentmcp.com/ar/apple-rejected-my-app",
+          "stage": "rejected",
+          "marketingOptIn": false,
+          "completionEvent": true,
+          "transport": "intercepted; no email or analytics sent"
+        }
+      ]
+    },
+    "limits": [
+      "No email or analytics delivered",
+      "Localized homepage CSS intentionally unchanged",
+      "Four representative questionnaire locales, not exhaustive",
+      "GitHub reported 22 existing dependency alerts including one critical",
+      "Research Fabric job 15583479-71bf-49ed-8749-261ce5ccbe00 returned zero target-specific candidates; GitHubResearch returned unrelated cards"
+    ]
+  },
+  "claimfix": {
+    "repository": "jabbertones-cloud/claimfix-mcp",
+    "pr": 42,
+    "head": "dd16f7768893cdad36ec1fa64d682dd44ef926fc",
+    "job": "4a6d9438-c963-4dd6-a56a-52062e1f6357",
+    "environment": "local workerd using exact deploy lockfile",
+    "status": "PASS",
+    "routes": [
+      "/",
+      "/index.html",
+      "/pricing",
+      "/privacy",
+      "/terms",
+      "/support",
+      "/llms.txt"
+    ],
+    "checks": [
+      "Trust pages byte-preserved",
+      "First-party checkout",
+      "Exposure disclaimer",
+      "Free-key form and API integration",
+      "Health identity",
+      "Unknown route 404",
+      "Unsupported home POST 405"
+    ],
+    "commentId": 7264262152,
+    "limits": [
+      "No free-key issuance, medical data, live checkout or production deployment"
+    ]
+  },
+  "native": {
+    "repository": "jabbertones-cloud/LocalizeShots",
+    "pr": 425,
+    "mergedCommit": "5ba4fb1b1897c3aebd4ae55c918d848522fc5d80",
+    "currentMainObserved": "4174c431427dd86b5b2ba91bf343fed1316a5793",
+    "scope": "Read existing source and prior native AX evidence; no new native runtime acceptance",
+    "blockers": [
+      "Installed M3 AiSCent 1.3.2 was not running/current source build; physical test phones offline; M1 and M3 disk pressure"
+    ]
+  },
+  "release": "HOLD: independent review, provenance, exact-main deployment and live acceptance not established"
+}

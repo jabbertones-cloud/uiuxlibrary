@@ -1,0 +1,1327 @@
+{
+  "schema": "smat.interface-lab.portfolio-loop.v1",
+  "date": "2026-11-29",
+  "interfaceBaseline": "dc93b38293b28e815659865dae8e9bd655eac13b",
+  "fleet": {
+    "rawSha256": "ce7e1f8de1808a541315429f6291ab9b9e04e95a297d2aa5c5bfc97470566abc",
+    "status": "HOLD",
+    "totals": {
+      "siteCount": 4,
+      "routeThemeRuns": 5,
+      "visualSitesAudited": 4,
+      "nonVisualRoutesSkipped": 0,
+      "customerTasksVerified": 0,
+      "sampledViewports": 85,
+      "failedRoutes": 0,
+      "heldRoutes": 1
+    },
+    "entries": [
+      {
+        "site": "aiscent",
+        "route": "/",
+        "status": "PASS_AUTOMATED_ONLY",
+        "counts": {
+          "fail": 0,
+          "hold": 0,
+          "automatedOnly": 17
+        },
+        "findings": []
+      },
+      {
+        "site": "ezseller",
+        "route": "/",
+        "status": "HOLD",
+        "counts": {
+          "fail": 0,
+          "hold": 17,
+          "automatedOnly": 0
+        },
+        "findings": [
+          {
+            "kind": "ORIGIN_POLICY_BLOCKED",
+            "severity": "HOLD",
+            "widths": [
+              280,
+              320,
+              360,
+              375,
+              390,
+              414,
+              600,
+              768,
+              820,
+              1024,
+              1180,
+              1366,
+              1280,
+              1440,
+              1920
+            ]
+          }
+        ]
+      },
+      {
+        "site": "claimfix",
+        "route": "/",
+        "status": "PASS_AUTOMATED_ONLY",
+        "counts": {
+          "fail": 0,
+          "hold": 0,
+          "automatedOnly": 17
+        },
+        "findings": []
+      },
+      {
+        "site": "claimfix",
+        "route": "/pricing",
+        "status": "PASS_AUTOMATED_ONLY",
+        "counts": {
+          "fail": 0,
+          "hold": 0,
+          "automatedOnly": 17
+        },
+        "findings": []
+      },
+      {
+        "site": "cashcrop",
+        "route": "/",
+        "status": "PASS_AUTOMATED_ONLY",
+        "counts": {
+          "fail": 0,
+          "hold": 0,
+          "automatedOnly": 17
+        },
+        "findings": []
+      }
+    ]
+  },
+  "ezseller": {
+    "sourceMain": "6428d0bd60106d52c6d9b9bd238a568cf998e660",
+    "sourceToLiveEquality": "NOT_VERIFIED",
+    "scope": "live DOM local mutation only, no requests submitted; not a source build or deploy",
+    "rawSha256": "a67ffb381b99eea3cf0887c6b6014c9743edad1967bc0cea4e18032fdd995c71",
+    "baselineFirstViewport": 6,
+    "candidateFirstViewport": 17,
+    "candidateActionable": 17,
+    "baselineAxeAffected": 0,
+    "candidateAxeAffected": 0,
+    "candidateOverflow": 0,
+    "blockedWrites": 17,
+    "rows": [
+      {
+        "viewport": "narrow-280",
+        "width": 280,
+        "height": 780,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "BELOW_OR_OUTSIDE_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 280,
+              "height": 780
+            },
+            "box": {
+              "x": 16,
+              "y": 1171.765625,
+              "width": 248,
+              "height": 46
+            },
+            "notVerified": [
+              "occlusion",
+              "click_actionability",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "NOT_RUN"
+          },
+          "trial": "NOT_RUN",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "48px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 280,
+              "height": 780
+            },
+            "box": {
+              "x": 16,
+              "y": 544.5,
+              "width": 248,
+              "height": 46
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "27.2px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "phone-small-320",
+        "width": 320,
+        "height": 568,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "BELOW_OR_OUTSIDE_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 320,
+              "height": 568
+            },
+            "box": {
+              "x": 16,
+              "y": 971.421875,
+              "width": 288,
+              "height": 46
+            },
+            "notVerified": [
+              "occlusion",
+              "click_actionability",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "NOT_RUN"
+          },
+          "trial": "NOT_RUN",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "48px",
+          "screenshot": {
+            "sha256": "53a90bf2c5f0a9cc43e3db043363ef45abbd0812caeaee6138fb214315112198"
+          }
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 320,
+              "height": 568
+            },
+            "box": {
+              "x": 16,
+              "y": 469.21875,
+              "width": 288,
+              "height": 46
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "27.2px",
+          "screenshot": {
+            "sha256": "6f88b05b1fd533c1148a4fed93cd7b99f406668fcbe17cecafbe6959f862669f"
+          }
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "phone-360",
+        "width": 360,
+        "height": 800,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "BELOW_OR_OUTSIDE_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 360,
+              "height": 800
+            },
+            "box": {
+              "x": 16,
+              "y": 925.203125,
+              "width": 328,
+              "height": 46
+            },
+            "notVerified": [
+              "occlusion",
+              "click_actionability",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "NOT_RUN"
+          },
+          "trial": "NOT_RUN",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "54px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 360,
+              "height": 800
+            },
+            "box": {
+              "x": 16,
+              "y": 436.28125,
+              "width": 328,
+              "height": 46
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "28.8px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "phone-375",
+        "width": 375,
+        "height": 812,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "BELOW_OR_OUTSIDE_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 375,
+              "height": 812
+            },
+            "box": {
+              "x": 16,
+              "y": 935.359375,
+              "width": 343,
+              "height": 46
+            },
+            "notVerified": [
+              "occlusion",
+              "click_actionability",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "NOT_RUN"
+          },
+          "trial": "NOT_RUN",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "56.25px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 375,
+              "height": 812
+            },
+            "box": {
+              "x": 16,
+              "y": 439.984375,
+              "width": 343,
+              "height": 46
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "30px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "phone-390",
+        "width": 390,
+        "height": 844,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "BELOW_OR_OUTSIDE_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "box": {
+              "x": 16,
+              "y": 922.21875,
+              "width": 358,
+              "height": 46
+            },
+            "notVerified": [
+              "occlusion",
+              "click_actionability",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "NOT_RUN"
+          },
+          "trial": "NOT_RUN",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "58.5px",
+          "screenshot": {
+            "sha256": "4a00edc23f5ac0e8e8dd53768f17628779e45bf04608d3684dfaa0430c56319f"
+          }
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "box": {
+              "x": 16,
+              "y": 419.640625,
+              "width": 358,
+              "height": 46
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "31.2px",
+          "screenshot": {
+            "sha256": "6f98cb0b880010ee22063bbc0ba447e72e7aa0fb9414cd67299a09f823817638"
+          }
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "phone-large-414",
+        "width": 414,
+        "height": 896,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "BELOW_OR_OUTSIDE_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 414,
+              "height": 896
+            },
+            "box": {
+              "x": 16,
+              "y": 888.078125,
+              "width": 382,
+              "height": 46
+            },
+            "notVerified": [
+              "occlusion",
+              "click_actionability",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "NOT_RUN"
+          },
+          "trial": "NOT_RUN",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "62.1px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 414,
+              "height": 896
+            },
+            "box": {
+              "x": 16,
+              "y": 425.546875,
+              "width": 382,
+              "height": 46
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "33.12px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "compact-tablet-600",
+        "width": 600,
+        "height": 960,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 600,
+              "height": 960
+            },
+            "box": {
+              "x": 16,
+              "y": 868,
+              "width": 568,
+              "height": 46
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "76px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 600,
+              "height": 960
+            },
+            "box": {
+              "x": 16,
+              "y": 381.796875,
+              "width": 568,
+              "height": 46
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "40px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "tablet-768",
+        "width": 768,
+        "height": 1024,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 768,
+              "height": 1024
+            },
+            "box": {
+              "x": 232,
+              "y": 766.609375,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "56px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 768,
+              "height": 1024
+            },
+            "box": {
+              "x": 232,
+              "y": 381,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "39.936px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "tablet-820",
+        "width": 820,
+        "height": 1180,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 820,
+              "height": 1180
+            },
+            "box": {
+              "x": 232,
+              "y": 770.203125,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "56px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 820,
+              "height": 1180
+            },
+            "box": {
+              "x": 232,
+              "y": 388.578125,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "42.64px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "tablet-landscape-1024",
+        "width": 1024,
+        "height": 768,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "BELOW_OR_OUTSIDE_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1024,
+              "height": 768
+            },
+            "box": {
+              "x": 232,
+              "y": 795.40625,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "occlusion",
+              "click_actionability",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "NOT_RUN"
+          },
+          "trial": "NOT_RUN",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "65.536px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1024,
+              "height": 768
+            },
+            "box": {
+              "x": 232,
+              "y": 384.390625,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "53.248px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "tablet-portrait-1024",
+        "width": 1024,
+        "height": 1366,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1024,
+              "height": 1366
+            },
+            "box": {
+              "x": 232,
+              "y": 795.40625,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "65.536px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1024,
+              "height": 1366
+            },
+            "box": {
+              "x": 232,
+              "y": 384.390625,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "53.248px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "tablet-landscape-1180",
+        "width": 1180,
+        "height": 820,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "BELOW_OR_OUTSIDE_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1180,
+              "height": 820
+            },
+            "box": {
+              "x": 232,
+              "y": 852.8125,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "occlusion",
+              "click_actionability",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "NOT_RUN"
+          },
+          "trial": "NOT_RUN",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "75.52px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1180,
+              "height": 820
+            },
+            "box": {
+              "x": 232,
+              "y": 407.15625,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "61.36px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "tablet-landscape-1366",
+        "width": 1366,
+        "height": 1024,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1366,
+              "height": 1024
+            },
+            "box": {
+              "x": 311,
+              "y": 916.015625,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "87.424px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1366,
+              "height": 1024
+            },
+            "box": {
+              "x": 311,
+              "y": 506.75,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "71.032px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "laptop-1280",
+        "width": 1280,
+        "height": 800,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "BELOW_OR_OUTSIDE_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1280,
+              "height": 800
+            },
+            "box": {
+              "x": 268,
+              "y": 889.640625,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "occlusion",
+              "click_actionability",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "NOT_RUN"
+          },
+          "trial": "NOT_RUN",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "81.92px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1280,
+              "height": 800
+            },
+            "box": {
+              "x": 268,
+              "y": 489.671875,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "66.56px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "laptop-1366",
+        "width": 1366,
+        "height": 768,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "BELOW_OR_OUTSIDE_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1366,
+              "height": 768
+            },
+            "box": {
+              "x": 311,
+              "y": 916.015625,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "occlusion",
+              "click_actionability",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "NOT_RUN"
+          },
+          "trial": "NOT_RUN",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "87.424px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1366,
+              "height": 768
+            },
+            "box": {
+              "x": 311,
+              "y": 506.75,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "71.032px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "desktop-1440",
+        "width": 1440,
+        "height": 900,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "BELOW_OR_OUTSIDE_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "box": {
+              "x": 348,
+              "y": 937.34375,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "occlusion",
+              "click_actionability",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "NOT_RUN"
+          },
+          "trial": "NOT_RUN",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "92.16px",
+          "screenshot": {
+            "sha256": "2cba49cf1601327d2cb03da5bb6111a6412ca2947ea7e58f3b545fbbe95444b2"
+          }
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "box": {
+              "x": 348,
+              "y": 511.125,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "72px",
+          "screenshot": {
+            "sha256": "37bb49db5bf33c1b60ed2f737c5dc7e855dd4247bcd62c16d74855a00c661ac2"
+          }
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      },
+      {
+        "viewport": "desktop-1920",
+        "width": 1920,
+        "height": 1080,
+        "baseline": {
+          "label": "baseline",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1920,
+              "height": 1080
+            },
+            "box": {
+              "x": 588,
+              "y": 969.0625,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "99.2px"
+        },
+        "candidate": {
+          "label": "candidate",
+          "witness": {
+            "status": "IN_FIRST_VIEWPORT",
+            "matches": 1,
+            "viewport": {
+              "width": 1920,
+              "height": 1080
+            },
+            "box": {
+              "x": 588,
+              "y": 511.125,
+              "width": 192.9375,
+              "height": 52.390625
+            },
+            "notVerified": [
+              "actual_click",
+              "destination_or_submission",
+              "human_notice",
+              "user_understanding",
+              "conversion"
+            ],
+            "trial": "ACTIONABLE"
+          },
+          "trial": "ACTIONABLE",
+          "axeViolationIds": [],
+          "overflow": false,
+          "scrollY": 0,
+          "font": "72px"
+        },
+        "protectedFormLinksPricingProofStatus": true,
+        "blockedWriteRequests": 1,
+        "otherBlocked": 1
+      }
+    ],
+    "candidateCss": ".seller-first-home .broad-ops-hero{padding-top:clamp(24px,4vw,56px)}.broad-hero-copy h1{max-width:21ch;font-size:clamp(2rem,5.2vw,4.5rem);line-height:1.02;margin-bottom:16px}.broad-hero-copy .instrument-label{margin-bottom:12px}.broad-hero-copy .lede{font-size:1rem;line-height:1.5}.broad-hero-copy .hero-email-form{margin-top:16px;margin-bottom:8px}.broad-hero-copy #hero-form-status{margin-top:8px}@media(max-width:620px){.broad-hero-copy h1{font-size:clamp(1.7rem,8vw,2.5rem)}.broad-hero-copy .instrument-label{margin-bottom:8px}.broad-hero-copy .hero-email-form{gap:8px}.broad-hero-copy .lede{margin-bottom:8px}}",
+    "candidateCopy": "Connect Seller Central to ChatGPT, Claude or compatible AI clients. Investigate reimbursements, listing issues, missing FBA units and sales changes with Amazon evidence. Approve supported listing changes before submission.",
+    "protected": "Original form outerHTML, original link multiset, trial status disclosure, pricing and proof text compared before/after. No actual clicks or email submission.",
+    "telemetry": {
+      "observed": "Same-origin POST /events/acquisition; resource type ping. Original read-only policy aborts this and the Cloudflare beacon.",
+      "source": "https://github.com/jabbertones-cloud/ezamazon/blob/6428d0bd60106d52c6d9b9bd238a568cf998e660/src/web/index.ts",
+      "decision": "Retain HOLD. No policy exception or permission change."
+    }
+  },
+  "native": {
+    "app": "AiSCent",
+    "bundleId": "com.smatdesign.localizeshots",
+    "installedVersion": "1.3.2",
+    "installedBuild": "202611040001",
+    "observed": "Actual Mac app window displays Manage your App Store release onboarding modal with Get Started. RemoteDesk window list returned AXApplication, AX snapshot contained only menu nodes; dry-run Get Started intent returned mac_intent_target_not_found.",
+    "screenshotSha256": "3a6802283146aca309b3b90638379ffff9e3c3233e7941626d17eec8b93e8167",
+    "status": "HOLD_NATIVE_ACTION_WITNESS",
+    "limitations": [
+      "Installed build is not bound to current main or TestFlight.",
+      "Window capture is not a native accessibility or action pass.",
+      "No native code, device settings, account or onboarding state changed."
+    ]
+  },
+  "research": {
+    "playwrightVersion": "1.65.1",
+    "playwrightPin": "bbd948344ea9a60bf1e6f125c02ca99b2b51593b",
+    "locatorSource": "https://github.com/microsoft/playwright/blob/bbd948344ea9a60bf1e6f125c02ca99b2b51593b/packages/playwright-core/src/client/locator.ts",
+    "locatorDocs": "https://github.com/microsoft/playwright/blob/bbd948344ea9a60bf1e6f125c02ca99b2b51593b/docs/src/api/class-locator.md",
+    "prior": "docs/FLEET-WEBSITE-DOGFOOD-20261117.md",
+    "githubResearch": "Actual cards and library searches returned no relevant implementation map.",
+    "fabricJob": "852ac110-3d07-4a61-a2b0-a87dc119a7a3",
+    "fabricStatus": "succeeded, zero relevant and target candidates; source document unresolved; not release proof.",
+    "appleHig": "https://developer.apple.com/design/human-interface-guidelines/onboarding",
+    "appleEvidence": "AppDev Atlas navigation audit returned seed context; HIG search returned onboarding; isHittable documentation lookup failed. No native change justified."
+  },
+  "jobs": [
+    "c0b9a412-a17a-422e-845e-2362558b5f9b",
+    "55407b75-2b04-489b-8e1c-9f28ae1739ea",
+    "d5a51fa6-49b1-48e5-ab08-bd80c7fd1f87"
+  ],
+  "release": "HOLD: experimental local helper only, no product source modification, no merge, no deployment, no actual customer conversion or independent visual judgment."
+}

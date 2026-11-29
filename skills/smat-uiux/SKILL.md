@@ -32,6 +32,18 @@ Do not start with decorative components. Start with the buyer's actual job, the 
 11. **Release proof**: Exact HEAD -> merge -> exact MAIN -> authorized deploy -> live SHA -> first-time customer journey -> adversarial regression. Validate `scripts/uiux-check.mjs receipt <file> --release` then obtain independent live/human proof. The script only verifies local file hashes and claims; it cannot itself declare production approval.
 12. **Iterate**: If a gate fails, produce issue -> cause -> donor-backed repair -> new measurement. Do not call a revision better without comparing the old and new failure. Stop only at explicit acceptance or give a precise HOLD ledger.
 
+## Design differentiation and redesign preservation (Hallmark research pilot)
+
+For web work, distinguish marketing pages, app workspaces, and individual components before choosing art direction. Start from the visitor's task, real product material and locked brand; vary composition between unrelated products instead of reusing a preferred theme. Review repeated generic layouts, decorative labels, nested cards, ornamental gradients and invented proof as context-dependent design smells. Preserve meaningful dense interfaces; native Apple work continues to follow native platform guidance.
+
+When redesigning, explicitly select polish, restyle, or full composition change. Capture the baseline route list, protected links, fields, handlers, test hooks, product facts and staging task outcomes before editing. Compare the same surfaces afterward, and require a recorded reason and authorization for any intentional change to protected behavior. Missing comparison coverage is HOLD. Source inventories complement, never replace, actual browser tasks, accessibility checks or independent screenshot critique.
+
+Hallmark v2 is an MIT source-pinned research candidate. The M1 pilot passed all 33 upstream tests, including renderer tests, and detected generic design patterns and removed links/fields. The opt-in local scanner is in experiments/hallmark/scan-local.mjs; it is not a hosted or installed MCP tool. Do not automatically run the donor installer, pass untrusted paths or URLs, or treat its exit code as release proof. Do not adopt a new photo/font/theme asset without its own rights review. See the project research note `docs/HALLMARK-V2-ADOPTION-20261128.md` for the pin, limits and proposed runtime acceptance matrix. Existing gates remain authoritative.
+
+## First-value action check (local experiment)
+
+Name the intended primary action before comparing designs. At the original scroll position, check whether its uniquely identified accessible control lies within the first viewport at every sampled size; Playwright visibility alone is insufficient. Record target dimensions, focus indication and the independently tested destination. Use the optional action-witness helper under experiments/hallmark/ when available. Keep old navigation distinct from new primary-action evidence, and label geometric visibility as such (not unobstructed clickability or human comprehension). Preserve protected facts and routes. CashCrop dogfood showed why: an equally clean static lint result hid a 320x568 regression until the viewport witness was measured.
+
 ## Minimum decision output
 
 Produce a compact, traceable ledger with: **customer task**, observed baseline, failure severity, user/business consequence, selected donor and exact pinned source, changed surface, expected behavior, automated gate results, before/after screenshots, human review evidence, observed first-time task results, exact source/deploy receipts, and **APPROVED / HOLD** status. `APPROVED` is reserved for independently observed human and live acceptance; never automatically returned by the scripts.
@@ -60,6 +72,15 @@ claiming hosted execution. Use `npm run test:mcp:fleet` for local client-to-
 Playwright proof, and `npm run test:hosted:preview` for a real authenticated
 Cloudflare remote-preview smoke with owner and public tokens from a private
 credential source.
+
+## Hallmark-informed design-quality pilot (advisory, web only)
+
+Hallmark v2 is an evaluated candidate, not an installed or approved Interface Lab runtime dependency. See the repository's `docs/HALLMARK-V2-ADOPTION-20261128.md` for source pin, synthetic CLI evidence and release holds. Do not install global hooks or call an arbitrary URL renderer on its behalf.
+
+- **Distinctiveness:** before composing, identify the real audience task, existing brand and available authentic product material. Compare meaningfully different directions in type, composition and hierarchy rather than recoloring the same template. Keep a product's visual system consistent while avoiding repeated layouts across unrelated products. A landing page, a working dashboard and a component need different design rules.
+- **Anti-pattern review:** inspect repeated generic gradients, nested card shells, decorative uppercase labels, overly uniform typography and spacing, pointless decoration, fake controls and unsupported product claims. Prioritize actual customer consequences. Record exceptions for legitimate density, brand or platform needs; these heuristics do not replace accessibility, real screenshots or task testing.
+- **Redesign preservation:** distinguish polish (keep layout and system), restyle (keep layout) and full redesign (recompose without silently changing business behavior). Before any edit, inventory exact routes, visible facts and claims, links, forms, fields, handlers, identifiers and test hooks. Afterward compare the same route inventory, source and screenshots; require staging task tests for protected outcomes. Do not accept missing routes, silently dropped wiring or unapproved changes to prices, permissions, billing or consent.
+- **Supplemental source audit:** with a trusted Hallmark checkout at the documented pin, run from the audited project's local root: \`HALLMARK_CHECKOUT=/absolute/pinned/hallmark node /absolute/interface-lab/experiments/hallmark/scan-local.mjs page relative/path.html relative/style.css\`. Choose page, app or component, select individual source files only, and keep the report local to the authorized operator. The contained scanner stages bounded regular files, verifies donor digests, restricts Node filesystem access, and reports the selected source hashes. This is a trusted-code guardrail, not hostile-code sandboxing. A REVIEW_REQUIRED result is advisory, not approval; missing dependency coverage stays unverified. Its exit code alone is not an approval: before mode can succeed with failures; requested render coverage can be absent; skipped comparisons can be warnings. Missing required coverage is HOLD. Preserve existing allowlisted Playwright/axe checks, reviewer judgment and live release gates. No native Apple UI conformance claims from web heuristics.
 
 ## Design constraints
 
