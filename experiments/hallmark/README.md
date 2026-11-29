@@ -50,3 +50,17 @@ Use action-witness.mjs with an existing Playwright page before any interaction t
     node --test experiments/hallmark/action-witness-pilot.mjs
 
 See cashcrop-first-value-receipt.json for exact source identities and measured results.
+
+## Portfolio loop, November 29 (live read-only and local redesign)
+
+Run the existing fleet command with the approved origin list. The observed run sampled 85 viewport cells across AiSCent, CashCrop, ClaimFix home/pricing and EzSeller. ClaimFix's previous overflow no longer reproduced. EzSeller remains HOLD because its acquisition analytics POST is intentionally aborted. Source review identified the endpoint; no request exception has been added.
+
+Run the opt-in product-specific experiment with the installed pinned Playwright browser:
+
+    node experiments/hallmark/ezseller-first-action-pilot.mjs
+
+It visits only the existing public EzSeller homepage in fresh contexts with the existing read-only network policy. It compares the unmodified page against a local DOM-only hero redesign, with exact form, original link multiset, pricing, trial disclaimer and proof-text checks. No actual click or submit. The new action-trial helper uses Playwright's native click trial only after geometric first-viewport containment and rejects changed scroll/geometry. It cannot establish a successful sign-in or customer conversion. Output and screenshots stay in a temporary directory. Baseline and candidate were checked with Axe at the same 17 sizes; the candidate button was on screen and actionable at all 17 vs six on screen in the baseline. Both had zero sampled Axe violations; the candidate had zero horizontal overflow. The source-grounded candidate retains existing functionality but is not yet a source build or deployed change.
+
+    node --test experiments/hallmark/action-trial-pilot.mjs
+
+See portfolio-loop-20261129.json for source references, measured evidence and native capture HOLD. Native capture on the installed AiSCent Mac build showed a real onboarding dialog, but AX exposed only menu items and the Get Started intent could not be grounded. Do not use a window screenshot alone as evidence of native action success. Obtain fresh, correct-build, window-scoped AX proof before editing or grading the app.
