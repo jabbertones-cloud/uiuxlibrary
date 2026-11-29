@@ -26,3 +26,17 @@ For upstream renderer tests, set HALLMARK_TEST_PUPPETEER to the isolated package
 Raw Hallmark grades are donor vocabulary, not SMAT release outcomes. Tool-specific stamp, pure-color and generic style rules may be irrelevant to a real locked brand. A syntactic overflow guard is not proof of actual overflow. Impeccable flags the repaired fixture's cream palette even though Hallmark's initial planted findings were removed; a second detector supplies context, not automatic taste approval. A clean accessibility scan does not demonstrate design originality, customer comprehension, or successful action outcomes.
 
 See ../../docs/HALLMARK-V2-ADOPTION-20261128.md and the comparison receipt for findings, limitations and remaining research gates. This is an executable research pilot only; it does not register a new tool or change production behavior.
+
+## Selected-file local scanner (operator-only prototype)
+
+From the audited project's root, with the trusted Hallmark checkout at the documented pin:
+
+    HALLMARK_CHECKOUT=/absolute/trusted/hallmark node /absolute/interface-lab/experiments/hallmark/scan-local.mjs page path/to/landing.html path/to/style.css
+
+Use page, app, or component scope. Select 1 to 32 relative UI source files; no directories, absolute paths, hidden path segments or symlinks. Maximum 512 KiB per file, 2 MiB aggregate. The prototype copies only the selected bytes to a private temporary tree, pins the actual Hallmark script and photo-catalog digests, clears the child environment, sets Node's permission mode to read only that tree, and applies a 15-second process timeout and 1 MiB output cap. It does not execute the input page or invoke Hallmark's renderer. The report binds selected input bytes to SHA-256 hashes and returns REVIEW_REQUIRED or HOLD, never release approval. Unselected local dependencies may be missing from the audit; this is not a complete source graph or runtime proof.
+
+Node's permission model is a trusted-code guardrail, not a sandbox for malicious code. Do not expose this experiment through a hosted MCP, untrusted tenant or arbitrary directory service. No global install, network retrieval, remote scan, or authenticated browser use. A successful result must still be followed by existing Playwright/axe, screenshot review and protected task checks.
+
+    HALLMARK_CHECKOUT=/absolute/trusted/hallmark node --test experiments/hallmark/contained-pilot.mjs
+
+The dedicated containment regression tests require the actual pinned donor. The CashCrop comparison is documented in cashcrop-dogfood-receipt.json; product source and candidate are not included in this repository or deployed.

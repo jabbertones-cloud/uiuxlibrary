@@ -1,0 +1,732 @@
+{
+  "schema": "smat.interface-lab.cashcrop-dogfood.v1",
+  "sourceRepo": "jabbertones-cloud/infinitedata",
+  "sourceCommit": "ca2071762b04ade0e412f273840067e0cf632936",
+  "sourcePath": "mcp/hosted/public/cashcrop/index.html",
+  "sourceSha256": "a82b626316d852c0f4ecea6637a521f4cfb5451c8de0394712b57a779d589a08",
+  "candidateSha256": "2a85675225a51335b2bc0d64ad77a661f0a6215fd79ea93dfbdc90e86be512d1",
+  "appLandingSourceSha256": "17d3805257a611b8c1935ad684924b7a507491a2d6feccbae10474a1b653d465",
+  "scope": "local CSS-only experiment on pinned owned source; NOT deployed and NOT bound to current live site",
+  "sourceOutsideStyleBlockByteEquivalent": true,
+  "revision": "Preserve palette and all source outside inline style; semantic color tokens, ordinary eyebrow case, focus-visible outline, heading text-wrap balance. No clipping or forced Hallmark stamp.",
+  "scans": {
+    "cashcrop-public-source-hallmark.json": {
+      "rawSha256": "5df8b0599c5c949ac21238536dda6593b59c50c4217180b39a7be3efb226bda2",
+      "result": {
+        "status": "REVIEW_REQUIRED",
+        "summary": {
+          "fails": 15,
+          "reflex": 8,
+          "warns": 3,
+          "waived": 0,
+          "rejected": 0,
+          "answered": 0,
+          "dismissed": 0,
+          "notes": 0,
+          "files": 1,
+          "render": "off"
+        },
+        "findings": [
+          {
+            "gate": "7a",
+            "grade": "FAIL",
+            "line": 5
+          },
+          {
+            "gate": "19",
+            "grade": "FAIL",
+            "line": 12
+          },
+          {
+            "gate": "20",
+            "grade": "FAIL",
+            "line": 1
+          },
+          {
+            "gate": "26a",
+            "grade": "FAIL",
+            "line": 1
+          },
+          {
+            "gate": "34",
+            "grade": "FAIL",
+            "line": 1
+          },
+          {
+            "gate": "48",
+            "grade": "FAIL",
+            "line": 5
+          },
+          {
+            "gate": "48",
+            "grade": "FAIL",
+            "line": 5
+          },
+          {
+            "gate": "48",
+            "grade": "FAIL",
+            "line": 5
+          },
+          {
+            "gate": "48",
+            "grade": "FAIL",
+            "line": 5
+          },
+          {
+            "gate": "48",
+            "grade": "FAIL",
+            "line": 5
+          },
+          {
+            "gate": "48",
+            "grade": "FAIL",
+            "line": 5
+          },
+          {
+            "gate": "48",
+            "grade": "FAIL",
+            "line": 5
+          },
+          {
+            "gate": "48",
+            "grade": "FAIL",
+            "line": 5
+          },
+          {
+            "gate": "48",
+            "grade": "FAIL",
+            "line": 5
+          },
+          {
+            "gate": "67",
+            "grade": "FAIL",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "26b",
+            "grade": "REFLEX",
+            "line": 1
+          },
+          {
+            "gate": "58",
+            "grade": "WARN",
+            "line": 9
+          },
+          {
+            "gate": "F1",
+            "grade": "WARN",
+            "line": 12
+          },
+          {
+            "gate": "F3",
+            "grade": "WARN",
+            "line": 5
+          }
+        ]
+      }
+    },
+    "cashcrop-revision-hallmark.json": {
+      "rawSha256": "52a2d7766636abb60bd8e4f45da7e98cebdd89161651720163b983cfd880642a",
+      "result": {
+        "status": "REVIEW_REQUIRED",
+        "summary": {
+          "fails": 3,
+          "reflex": 9,
+          "warns": 2,
+          "waived": 0,
+          "rejected": 0,
+          "answered": 0,
+          "dismissed": 0,
+          "notes": 0,
+          "files": 1,
+          "render": "off"
+        },
+        "findings": [
+          {
+            "gate": "19",
+            "grade": "FAIL",
+            "line": 12
+          },
+          {
+            "gate": "20",
+            "grade": "FAIL",
+            "line": 1
+          },
+          {
+            "gate": "34",
+            "grade": "FAIL",
+            "line": 1
+          },
+          {
+            "gate": "7b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "24b",
+            "grade": "REFLEX",
+            "line": 5
+          },
+          {
+            "gate": "26b",
+            "grade": "REFLEX",
+            "line": 1
+          },
+          {
+            "gate": "58",
+            "grade": "WARN",
+            "line": 9
+          },
+          {
+            "gate": "F1",
+            "grade": "WARN",
+            "line": 12
+          }
+        ]
+      }
+    },
+    "cashcrop-app-landing-source-hallmark.json": {
+      "rawSha256": "a490dc1e6416c6659b7575c0078ea220a075e843d7253d24b5e6d5139f007f98",
+      "result": {
+        "status": "REVIEW_REQUIRED",
+        "summary": {
+          "fails": 8,
+          "reflex": 2,
+          "warns": 1,
+          "waived": 0,
+          "rejected": 0,
+          "answered": 0,
+          "dismissed": 0,
+          "notes": 0,
+          "files": 1,
+          "render": "off"
+        },
+        "findings": [
+          {
+            "gate": "54",
+            "grade": "FAIL",
+            "line": 279
+          },
+          {
+            "gate": "54",
+            "grade": "FAIL",
+            "line": 307
+          },
+          {
+            "gate": "54",
+            "grade": "FAIL",
+            "line": 358
+          },
+          {
+            "gate": "63",
+            "grade": "FAIL",
+            "line": 234
+          },
+          {
+            "gate": "67",
+            "grade": "FAIL",
+            "line": 279
+          },
+          {
+            "gate": "67",
+            "grade": "FAIL",
+            "line": 307
+          },
+          {
+            "gate": "67",
+            "grade": "FAIL",
+            "line": 338
+          },
+          {
+            "gate": "67",
+            "grade": "FAIL",
+            "line": 358
+          },
+          {
+            "gate": "26b",
+            "grade": "REFLEX",
+            "line": 1
+          },
+          {
+            "gate": "26b",
+            "grade": "REFLEX",
+            "line": 1
+          },
+          {
+            "gate": "74",
+            "grade": "WARN",
+            "line": 225
+          }
+        ]
+      }
+    },
+    "cashcrop-index.html-impeccable.json": {
+      "rawSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "result": {
+        "count": 0,
+        "ruleIds": []
+      }
+    },
+    "cashcrop-landing.tsx-impeccable.json": {
+      "rawSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "result": {
+        "count": 0,
+        "ruleIds": []
+      }
+    }
+  },
+  "browser": {
+    "rawSha256": "a4e0720de37fa6555c62de065c44fbb31c28ae60fe51720a8661cbd9f05b9142",
+    "cases": [
+      {
+        "name": "before",
+        "elapsedMs": 24768,
+        "status": "PASS_AUTOMATED_ONLY",
+        "viewports": [
+          {
+            "viewport": "narrow-280",
+            "width": 280,
+            "height": 780,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "6425db76b7cfa90752adf4c5ce6e9e3b8cc61b9deff5f33d553d20b24e04e336"
+          },
+          {
+            "viewport": "phone-small-320",
+            "width": 320,
+            "height": 568,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "d96faa8bbbe7bc4445f07ffbfb4f8e19a5cacee59ed4cb02e321cbcb36ffe953"
+          },
+          {
+            "viewport": "phone-360",
+            "width": 360,
+            "height": 800,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "34eaffeaa5a464802e19da5a0a5e5efffa71d1acff91bc0f031ca65ad5a9d577"
+          },
+          {
+            "viewport": "phone-375",
+            "width": 375,
+            "height": 812,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "1f5cbbb823ac70b13f257ac0d8fa658f888c8719ab33df640cae0e9743502fe6"
+          },
+          {
+            "viewport": "phone-390",
+            "width": 390,
+            "height": 844,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "7d77d2ab1ae80ab92d076ff43a658af1865caa4ac696ce5b1761cf7729646d11"
+          },
+          {
+            "viewport": "phone-large-414",
+            "width": 414,
+            "height": 896,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "3199ed0243fd4c1dd74ee14d452e6ccb8c2d2bc6d600f546c1a1e26d322a4432"
+          },
+          {
+            "viewport": "compact-tablet-600",
+            "width": 600,
+            "height": 960,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "ed0688be9cd7211165676fdad886582bc929d707671381b168a0bb658cc2001a"
+          },
+          {
+            "viewport": "tablet-768",
+            "width": 768,
+            "height": 1024,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "6ea0dc5c6c40f2d346aef212a4384a1a32dce6df8882cb19102e2e9e2dc2b271"
+          },
+          {
+            "viewport": "tablet-820",
+            "width": 820,
+            "height": 1180,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "ed3d0491be4bb411771a895b565dfe9e3318cdc5453bfe948b87545dddd3149e"
+          },
+          {
+            "viewport": "tablet-landscape-1024",
+            "width": 1024,
+            "height": 768,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "44d8474732c3f215d937e047ff5cce828b2f13c3d19f614c42e3b7bf62966a3a"
+          },
+          {
+            "viewport": "tablet-portrait-1024",
+            "width": 1024,
+            "height": 1366,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "d00dc211286f4c3771c089657349478a0cf5191a3dc56c4b0fed74e1796f3f91"
+          },
+          {
+            "viewport": "tablet-landscape-1180",
+            "width": 1180,
+            "height": 820,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "9c744c15a4140463275e80da4d965e19508c135b50c23f47ea263d3142f9a99c"
+          },
+          {
+            "viewport": "tablet-landscape-1366",
+            "width": 1366,
+            "height": 1024,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "cb84906d316a83475ad3d508f27cbee1258f53aaf61fb6e90f7d0879ea8f1d55"
+          },
+          {
+            "viewport": "laptop-1280",
+            "width": 1280,
+            "height": 800,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "8fc99eea72fadced170ccae36798965837f96dc9efae4e90d672c094214d9c24"
+          },
+          {
+            "viewport": "laptop-1366",
+            "width": 1366,
+            "height": 768,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "8bc414cee5f77e636b4f0222ec7a7e2ad8d74dca52ae024273b4d9cfa37f5cc5"
+          },
+          {
+            "viewport": "desktop-1440",
+            "width": 1440,
+            "height": 900,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "b4b5fa81ed8c4452f2d92c6138f0c130f30ad3d11834b7d17ba93581a78a4962"
+          },
+          {
+            "viewport": "desktop-1920",
+            "width": 1920,
+            "height": 1080,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "981871e2206a4bfa3cd84b83cbe2b8a630287511aeea84d2a13650a4a7160e73"
+          }
+        ],
+        "flow": {
+          "status": "FAIL",
+          "steps": [
+            {
+              "action": "click",
+              "result": "PASS"
+            },
+            {
+              "action": "assertText",
+              "result": "FAIL"
+            }
+          ],
+          "screenshotSha256": "24c3ed8b5575d2d4e8ebb47fde822b70a953016a7e3333628120f2c532e82d47"
+        }
+      },
+      {
+        "name": "after",
+        "elapsedMs": 23798,
+        "status": "PASS_AUTOMATED_ONLY",
+        "viewports": [
+          {
+            "viewport": "narrow-280",
+            "width": 280,
+            "height": 780,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "76bb3117a16000ba166104f6c4d182cdc6a6b695292996c2f27da8ce162a29fe"
+          },
+          {
+            "viewport": "phone-small-320",
+            "width": 320,
+            "height": 568,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "94a13b6f05a529fac557912e4037882ff02759406e1014a3e93d590d9b0acb52"
+          },
+          {
+            "viewport": "phone-360",
+            "width": 360,
+            "height": 800,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "eee6de419970241c907f21e2fd915cc4b528f70e713ee652ec1088dcf64e8fe1"
+          },
+          {
+            "viewport": "phone-375",
+            "width": 375,
+            "height": 812,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "2370ae80171852a371b5e44d27436bbb273365e8827b9f6e06a1faf4a1317e34"
+          },
+          {
+            "viewport": "phone-390",
+            "width": 390,
+            "height": 844,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "2c5942f2fb1956f6031db074c0333a664fcbcab2027957cbd1590c2cf6475703"
+          },
+          {
+            "viewport": "phone-large-414",
+            "width": 414,
+            "height": 896,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "34ac5000b58713e95f023cfd656a616a283712fde8427182a41147b0c281e56c"
+          },
+          {
+            "viewport": "compact-tablet-600",
+            "width": 600,
+            "height": 960,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "321f48a3ae8345e12e6e24124a81fbf7ad0fde6ae39816a195d02e3bf6e19074"
+          },
+          {
+            "viewport": "tablet-768",
+            "width": 768,
+            "height": 1024,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "e9a2869673b54581d35b8cedc2cfda3b68a2a458340289a1dc83122f4df38296"
+          },
+          {
+            "viewport": "tablet-820",
+            "width": 820,
+            "height": 1180,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "d374c9b3c181f5f8fc583204a072d1754512bf6b1ed46798496fd47fdd6c50fc"
+          },
+          {
+            "viewport": "tablet-landscape-1024",
+            "width": 1024,
+            "height": 768,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "b8ec24d0d674fd0221f2c4d18806abbdbcedc7913d93e9568148878c6285eebc"
+          },
+          {
+            "viewport": "tablet-portrait-1024",
+            "width": 1024,
+            "height": 1366,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "168a72f6647f2766656c38fdc131c8209696f9874748adbd2c3224edcb5328a4"
+          },
+          {
+            "viewport": "tablet-landscape-1180",
+            "width": 1180,
+            "height": 820,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "2ca0bd2b7a7c67f08a9ffeebb051f266d8174d4f4062bfa0c35d8fc169532634"
+          },
+          {
+            "viewport": "tablet-landscape-1366",
+            "width": 1366,
+            "height": 1024,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "dd846d3e0204d9dc608f4b8ed0d05f76f20757f4da3c4b5cc735a8a380ef2b80"
+          },
+          {
+            "viewport": "laptop-1280",
+            "width": 1280,
+            "height": 800,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "37b47945189cb1f1da47cc10e70754db47045ed822538b39615f5587d3e85a2d"
+          },
+          {
+            "viewport": "laptop-1366",
+            "width": 1366,
+            "height": 768,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "7a5af5736fe7c59b9308e47d336c35eb5820a8b710b6c10899007c0e129c2c45"
+          },
+          {
+            "viewport": "desktop-1440",
+            "width": 1440,
+            "height": 900,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "23014d14a5b9767ca5b83ba70c6e472a0cde038e994e40d91f1284764c901065"
+          },
+          {
+            "viewport": "desktop-1920",
+            "width": 1920,
+            "height": 1080,
+            "status": "PASS_AUTOMATED_ONLY",
+            "axe": [],
+            "overflow": false,
+            "screenshotSha256": "a9af0ec4485cb6f25ab3111c5c2946d2598151462b696dbe20a67dadf4c33fb3"
+          }
+        ],
+        "flow": {
+          "status": "FAIL",
+          "steps": [
+            {
+              "action": "click",
+              "result": "PASS"
+            },
+            {
+              "action": "assertText",
+              "result": "FAIL"
+            }
+          ],
+          "screenshotSha256": "24c3ed8b5575d2d4e8ebb47fde822b70a953016a7e3333628120f2c532e82d47"
+        }
+      }
+    ]
+  },
+  "correctedNavigation": {
+    "rawSha256": "8a332c5bd3e72b21b93fc7511dc1458239fc654421c49d999aa850bd6b7df7c7",
+    "cases": [
+      {
+        "name": "before",
+        "fragment": "#pricing",
+        "uniquePlanVisible": true,
+        "blockedRequests": 0,
+        "flow": "PASS_SCRIPTED_ONLY",
+        "steps": [
+          "PASS",
+          "PASS"
+        ],
+        "screenshotSha256": "24c3ed8b5575d2d4e8ebb47fde822b70a953016a7e3333628120f2c532e82d47"
+      },
+      {
+        "name": "after",
+        "fragment": "#pricing",
+        "uniquePlanVisible": true,
+        "blockedRequests": 0,
+        "flow": "PASS_SCRIPTED_ONLY",
+        "steps": [
+          "PASS",
+          "PASS"
+        ],
+        "screenshotSha256": "24c3ed8b5575d2d4e8ebb47fde822b70a953016a7e3333628120f2c532e82d47"
+      }
+    ]
+  },
+  "limitations": [
+    "Initial assertText Pricing ambiguous with duplicate nav/heading; corrected unique price text and actual URL fragment passed. Initial FAIL retained in browser receipt.",
+    "No live deploy or proof this repository source equals current live site.",
+    "No human visual or customer acceptance.",
+    "React component scanned without full dependency graph.",
+    "Raw artifacts and images retained in M1 scratch; hashes do not reproduce them."
+  ]
+}

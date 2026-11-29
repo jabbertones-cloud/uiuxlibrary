@@ -1,0 +1,64 @@
+{
+  "status": "DRAFT_CALLER_AUTHORED_NOT_PUBLISHED",
+  "sourceAdmission": {
+    "sources": [
+      {
+        "repo": "Nutlope/hallmark",
+        "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+        "path": "skills/hallmark/scripts/sloplint.mjs",
+        "symbol": "collectFiles, importsOf, linksOf, buildContext, projectRoot, JSON report",
+        "url": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark/scripts/sloplint.mjs",
+        "license": "MIT",
+        "licenseVerified": true,
+        "evidenceState": "verified"
+      }
+    ],
+    "evidence": {}
+  },
+  "card": {
+    "slug": "hallmark-contained-static-design-review",
+    "title": "Contain pinned Hallmark static design review to a selected-file snapshot",
+    "problem": "Hallmark traverses linked stylesheets outside explicitly selected files; exit code is not design approval.",
+    "pattern": "Copy bounded operator-selected regular UI source bytes into a private symlink-free snapshot; verify pinned donor bytes, clear child environment, run Node permission mode and static JSON only with fixed limits; keep review findings distinct from release decisions.",
+    "counterPattern": "Unrestricted recursive scans, arbitrary URLs, shared authenticated browser sessions, or interpreting lint exit zero as release approval.",
+    "stacks": [
+      "node",
+      "hallmark",
+      "static-design-review"
+    ],
+    "tags": [
+      "sloplint",
+      "selected-files",
+      "permission-model",
+      "design-quality"
+    ],
+    "sources": [
+      {
+        "repo": "Nutlope/hallmark",
+        "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+        "path": "skills/hallmark/scripts/sloplint.mjs",
+        "symbol": "collectFiles, importsOf, linksOf, buildContext, projectRoot, JSON report",
+        "license": "MIT",
+        "licenseVerified": true,
+        "url": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark/scripts/sloplint.mjs"
+      }
+    ],
+    "failureModes": [
+      "External linked CSS can escape an unrestricted scan",
+      "Permission mode is not a hostile-code sandbox",
+      "Missing local dependencies may be skipped",
+      "Hallmark before mode exits successfully even with findings",
+      "A generic style rule may flag a deliberate brand choice"
+    ],
+    "tests": [
+      "10 contained-pilot groups on M1, including two stylesheet escapes, symlinks, input limits, tampered donor, partial coverage and symlinked CLI invocation",
+      "33 upstream tests passed in prior pilot",
+      "Actual CashCrop source CSS-only comparison and independent browser/flow checks"
+    ],
+    "internalUses": [
+      "uiuxlibrary experimental branch only"
+    ],
+    "evidence": {},
+    "body": "Source location and MIT license independently checked. Local experimental behavior measured; no production reuse, conversion claim, or canonical admission."
+  }
+}
