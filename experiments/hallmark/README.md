@@ -72,3 +72,13 @@ The ClaimFix source candidate in PR #42 was tested on M1. A direct link to the e
 A separate exact-origin/path/method acquisition-event classification experiment on EzSeller reduced unexplained blocked requests from one to zero on three sampled widths while preserving zero completed writes. Unknown writes still fail closed. Do not generalize this suppression to other hosts or POST routes. No production audit policy change has been committed: the source-specific GitHubResearch/Fabric gate remains incomplete.
 
 For native work, record the installed binary/build, actual window screenshot and native post-action witness separately. An installed AiSCent build from November 4 displayed the onboarding sheet, but both generic AX and the existing AiSCent witness failed to ground its controls; a coordinate action did not advance the observed screen. Do not attribute this failure to the later source navigation fix. The iOS device tool interpreter was repaired and USB discovery is healthy but no device is attached; the simulator runtime is unavailable. Do not start Xcode builds below the host disk safety floor. See portfolio-feedback-claimfix-native-20261129.json.
+
+## AiSCent feedback: destination meaning, not just a working link
+
+The 2026-11-29 read-only comparison moved the existing free-questionnaire sentence ahead of the primary action and retained all other sentences, links and proof. First-viewport hero action presence improved from 12/17 to 17/17, with native Playwright trial actionability at all 17, no sampled Axe violations or horizontal overflow. The separate header action already worked. This was local DOM-only experimentation, not a product source build or deployment.
+
+The live English questionnaire reproduced existing aiscent-help-site issue #75: submitted with no Apple reply, submitted with a reply, and explicit rejection all exposed the rejection-specific detail guide. A bounded local DOM trial removed that link only for the two submitted cases and verified unchanged heading, advice, disclaimer, optional email form, and all other destinations. Explicit rejection retained its guide. All non-read requests remained blocked. Run the research-only replay from this repository with the existing browser installed:
+
+    node experiments/hallmark/aiscent-result-pilot.mjs
+
+See aiscent-feedback-20261129.json for measured evidence, research limits and the precise source correction proposal. Do not certify production routing, localized behavior, saved-result email links or customer outcomes from this DOM trial. Source implementation and release remain HOLD until target-specific evidence, actual product build and locale/analytics/email regression checks are available.

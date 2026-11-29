@@ -1,0 +1,291 @@
+{
+  "schema": "smat.interface-lab.aiscent-feedback.v1",
+  "date": "2026-11-29",
+  "interfaceBaseline": "718a105b31a75de1e411ba787b2d942d84effeee",
+  "productMain": "a3296b8867808f3a8f969cbbc9b896c00ce1249b",
+  "issue": "https://github.com/jabbertones-cloud/aiscent-help-site/issues/75",
+  "scope": "live read-only DOM comparison, not a source build; all writes aborted; no user data entered",
+  "rawSha256": "6dea4a4e7ae64b54a257cb2790b885566d13acc3d73d37b8fdf09fc2eeac6558",
+  "routingRawSha256": "83e7dcc421c6ac5ca8caea0f3086afe9e8edf7d03e51c2a73e9544cce0ceaa5e",
+  "hero": {
+    "viewports": 17,
+    "baselineFirstViewport": 12,
+    "candidateFirstViewport": 17,
+    "candidateActionable": 17,
+    "baselineAxeAffected": 0,
+    "candidateAxeAffected": 0,
+    "candidateOverflow": 0,
+    "protectedCopyLinksProof": true,
+    "styles": ".hero.shell{padding-top:clamp(28px,4vw,56px);padding-bottom:60px;gap:36px;min-height:0}.hero.shell h1{font-size:clamp(2.5rem,6vw,5rem);line-height:.99;margin:18px 0 18px}.hero.shell .hero-copy{font-size:17px;line-height:1.5;margin:0 0 16px}.hero.shell .hero-actions{margin-top:16px;gap:12px 24px;flex-wrap:wrap}.hero.shell .hero-actions .button{min-height:48px}.hero.shell .microcopy{margin:12px 0 18px}@media(max-width:620px){.hero.shell{padding-top:22px;gap:24px}.hero.shell h1{font-size:clamp(2rem,10vw,3.2rem);line-height:1.04;margin:12px 0}.hero.shell .hero-copy{font-size:16px;line-height:1.45}.hero.shell .hero-actions{margin-top:12px;gap:10px}.hero.shell .microcopy{margin:10px 0 14px}}",
+    "rows": [
+      {
+        "width": 280,
+        "height": 780,
+        "before": "BELOW_OR_OUTSIDE_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "before": "BELOW_OR_OUTSIDE_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE",
+        "beforeScreenshotSha256": "48fb5ef0509aae5361db456471e8eb7361cf35766620d035446d2f8130a5f2f7",
+        "afterScreenshotSha256": "ef5e0076944d36f758bd225a69a3f9f393db91a709f4e0a3c6620e8620fc2a96"
+      },
+      {
+        "width": 360,
+        "height": 800,
+        "before": "BELOW_OR_OUTSIDE_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 375,
+        "height": 812,
+        "before": "BELOW_OR_OUTSIDE_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE",
+        "beforeScreenshotSha256": "4ee3bb6549e4b76340591d58aaaf8f861800643f6b42e10027f11330cc99bdaa",
+        "afterScreenshotSha256": "8890ac8026d091c3e8a090c25e64c53ee94eff1cc6b35dcab71a63df52bafb0f"
+      },
+      {
+        "width": 414,
+        "height": 896,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 600,
+        "height": 960,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 1024,
+        "height": 1366,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 1180,
+        "height": 820,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 1366,
+        "height": 1024,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 1280,
+        "height": 800,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "before": "BELOW_OR_OUTSIDE_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE",
+        "beforeScreenshotSha256": "b1a0c8f601b75f86a302fb600e7b11c4e5ecbcdf9fb14e5df7f35d584a68da51",
+        "afterScreenshotSha256": "27a2391df0bd6a785a749aea39230cf746ad505b25a3dafe7da489e959133548"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "before": "IN_FIRST_VIEWPORT",
+        "after": "IN_FIRST_VIEWPORT",
+        "trial": "ACTIONABLE"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "name": "submitted-no-reply",
+      "answers": [
+        "I already sent it to Apple I'm waiting for Apple.",
+        "No",
+        "Yes"
+      ],
+      "result": {
+        "heading": "Your app is already with Apple. Do not create work just to feel busy.",
+        "advice": "Already true\n\n✓ You completed the submission step.\n\n✓ Apple now has a version to review.\n\nWhat to do next\n\n1 Wait for the current review result unless Apple asks for information.\n\n2 Keep your release details handy so you can respond quickly if they send something back.",
+        "variant": "agent_first",
+        "links": [
+          {
+            "name": "I already have AiSCent →",
+            "destination": "aiscent://onboarding"
+          },
+          {
+            "name": "Show me how to connect my agent",
+            "destination": "/connectors"
+          },
+          {
+            "name": "Get AiSCent on the App Store →",
+            "destination": "https://apps.apple.com/us/app/aiscent/id6763629753"
+          },
+          {
+            "name": "Read the detailed next-step guide",
+            "destination": "/apple-rejected-my-app"
+          }
+        ],
+        "emailOptional": true,
+        "disclaimer": "This check is guidance, not a promise of App Review approval. Apple makes the review decision."
+      },
+      "writes": 0,
+      "blocked": 7,
+      "telemetry": 1
+    },
+    {
+      "name": "submitted-reply",
+      "answers": [
+        "I already sent it to Apple I'm waiting for Apple.",
+        "Yes",
+        "Yes"
+      ],
+      "result": {
+        "heading": "Your app is already with Apple. Do not create work just to feel busy.",
+        "advice": "Already true\n\n✓ You completed the submission step.\n\n✓ Apple now has a version to review.\n\nWhat to do next\n\n1 Wait for the current review result unless Apple asks for information.\n\n2 Keep your release details handy so you can respond quickly if they send something back.",
+        "variant": "app_store_first",
+        "links": [
+          {
+            "name": "Get AiSCent on the App Store →",
+            "destination": "https://apps.apple.com/us/app/aiscent/id6763629753"
+          },
+          {
+            "name": "Show me how to connect my agent",
+            "destination": "/connectors"
+          },
+          {
+            "name": "Read the detailed next-step guide",
+            "destination": "/apple-rejected-my-app"
+          }
+        ],
+        "emailOptional": true,
+        "disclaimer": "This check is guidance, not a promise of App Review approval. Apple makes the review decision."
+      },
+      "writes": 0,
+      "blocked": 7,
+      "telemetry": 1
+    },
+    {
+      "name": "rejected",
+      "answers": [
+        "Apple rejected it I have a message from Apple and need the next move.",
+        "Yes, I have it",
+        "No"
+      ],
+      "result": {
+        "heading": "Start with Apple's latest message—not another giant checklist.",
+        "advice": "Already true\n\n✓ Your app reached App Review.\n\n✓ You have a concrete response from Apple to work from.\n\nWhat to do next\n\n1 Use the newest rejection message as the source of truth.\n\n2 Identify the smallest change that directly answers what Apple flagged.\n\n3 Verify that change before sending the app back.",
+        "variant": "app_store_first",
+        "links": [
+          {
+            "name": "Get AiSCent on the App Store →",
+            "destination": "https://apps.apple.com/us/app/aiscent/id6763629753"
+          },
+          {
+            "name": "Show me how to connect my agent",
+            "destination": "/connectors"
+          },
+          {
+            "name": "Read the detailed next-step guide",
+            "destination": "/apple-rejected-my-app"
+          }
+        ],
+        "emailOptional": true,
+        "disclaimer": "This check is guidance, not a promise of App Review approval. Apple makes the review decision."
+      },
+      "writes": 0,
+      "blocked": 7,
+      "telemetry": 1
+    }
+  ],
+  "routingTrial": {
+    "scope": "live read-only observation plus local DOM-only comparison",
+    "results": [
+      {
+        "scenario": "submitted-no-reply",
+        "observedGuideCount": 1,
+        "localCandidateGuideCount": 0,
+        "protectedContent": true,
+        "writes": 0,
+        "blocked": 8
+      },
+      {
+        "scenario": "submitted-reply",
+        "observedGuideCount": 1,
+        "localCandidateGuideCount": 0,
+        "protectedContent": true,
+        "writes": 0,
+        "blocked": 8
+      },
+      {
+        "scenario": "explicit-rejection",
+        "observedGuideCount": 1,
+        "localCandidateGuideCount": 1,
+        "protectedContent": true,
+        "writes": 0,
+        "blocked": 8
+      }
+    ]
+  },
+  "sourceCorrectionProposal": "Use the existing nullable/absent detail-link pattern for submitted status: no rejection guide unless the user explicitly selects rejection. Preserve completion analytics, optional email result and existing localized launch-check fallback; validate those in the actual product build. Do not invent a destination or infer rejection from any Apple message.",
+  "research": {
+    "githubResearch": "TaskMap retrieval returned unrelated patterns and no evidence files; not accepted for production implementation",
+    "fabricJob": "8303f56f-6159-4446-9ec0-fc11b46d6a67",
+    "fabricStatus": "succeeded; zero target candidates; two sibling candidates",
+    "expert": "Product Design repository corpus only",
+    "donors": [
+      "existing Playwright action trial and read-only routing",
+      "Hallmark source-pinned research guidance"
+    ]
+  },
+  "release": "HOLD: local DOM only; no product source change/build, locale matrix, email delivery or analytics acceptance; no production merge/deploy or conversion claim"
+}
