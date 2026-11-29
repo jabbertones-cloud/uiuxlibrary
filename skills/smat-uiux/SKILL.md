@@ -61,6 +61,15 @@ Playwright proof, and `npm run test:hosted:preview` for a real authenticated
 Cloudflare remote-preview smoke with owner and public tokens from a private
 credential source.
 
+## Hallmark-informed design-quality pilot (advisory, web only)
+
+Hallmark v2 is an evaluated candidate, not an installed or approved Interface Lab runtime dependency. See the repository's `docs/HALLMARK-V2-ADOPTION-20261128.md` for source pin, synthetic CLI evidence and release holds. Do not install global hooks or call an arbitrary URL renderer on its behalf.
+
+- **Distinctiveness:** before composing, identify the real audience task, existing brand and available authentic product material. Compare meaningfully different directions in type, composition and hierarchy rather than recoloring the same template. Keep a product's visual system consistent while avoiding repeated layouts across unrelated products. A landing page, a working dashboard and a component need different design rules.
+- **Anti-pattern review:** inspect repeated generic gradients, nested card shells, decorative uppercase labels, overly uniform typography and spacing, pointless decoration, fake controls and unsupported product claims. Prioritize actual customer consequences. Record exceptions for legitimate density, brand or platform needs; these heuristics do not replace accessibility, real screenshots or task testing.
+- **Redesign preservation:** distinguish polish (keep layout and system), restyle (keep layout) and full redesign (recompose without silently changing business behavior). Before any edit, inventory exact routes, visible facts and claims, links, forms, fields, handlers, identifiers and test hooks. Afterward compare the same route inventory, source and screenshots; require staging task tests for protected outcomes. Do not accept missing routes, silently dropped wiring or unapproved changes to prices, permissions, billing or consent.
+- **Supplemental source audit:** only when the pinned, license-reviewed CLI is independently available in an isolated trusted checkout, use its static JSON report as a second opinion, with page/app/component scope. Its exit code alone is not an approval: before mode can succeed with failures; requested render coverage can be absent; skipped comparisons can be warnings. Missing required coverage is HOLD. Preserve existing allowlisted Playwright/axe checks, reviewer judgment and live release gates. No native Apple UI conformance claims from web heuristics.
+
 ## Design constraints
 
 - Brand and narrative first; **never** force the same purple gradient, rounded cards, glass effect, typography pairing or token palette across unrelated products. Generic sameness is a design failure, not evidence of consistency.
