@@ -32,6 +32,14 @@ Do not start with decorative components. Start with the buyer's actual job, the 
 11. **Release proof**: Exact HEAD -> merge -> exact MAIN -> authorized deploy -> live SHA -> first-time customer journey -> adversarial regression. Validate `scripts/uiux-check.mjs receipt <file> --release` then obtain independent live/human proof. The script only verifies local file hashes and claims; it cannot itself declare production approval.
 12. **Iterate**: If a gate fails, produce issue -> cause -> donor-backed repair -> new measurement. Do not call a revision better without comparing the old and new failure. Stop only at explicit acceptance or give a precise HOLD ledger.
 
+## Design differentiation and redesign preservation (Hallmark research pilot)
+
+For web work, distinguish marketing pages, app workspaces, and individual components before choosing art direction. Start from the visitor's task, real product material and locked brand; vary composition between unrelated products instead of reusing a preferred theme. Review repeated generic layouts, decorative labels, nested cards, ornamental gradients and invented proof as context-dependent design smells. Preserve meaningful dense interfaces; native Apple work continues to follow native platform guidance.
+
+When redesigning, explicitly select polish, restyle, or full composition change. Capture the baseline route list, protected links, fields, handlers, test hooks, product facts and staging task outcomes before editing. Compare the same surfaces afterward, and require a recorded reason and authorization for any intentional change to protected behavior. Missing comparison coverage is HOLD. Source inventories complement, never replace, actual browser tasks, accessibility checks or independent screenshot critique.
+
+Hallmark v2 is an MIT source-pinned research candidate. The M1 static fixture detected generic design patterns and removed links/fields; renderer tests were skipped. Do not claim it is installed or an integrated MCP tool, automatically run its installer, pass it untrusted paths or URLs, or treat its exit code as release proof. Do not adopt a new photo/font/theme asset without its own rights review. See the project research note `docs/HALLMARK-V2-ADOPTION-20261128.md` for the pin, limits and proposed runtime acceptance matrix. Existing gates remain authoritative.
+
 ## Minimum decision output
 
 Produce a compact, traceable ledger with: **customer task**, observed baseline, failure severity, user/business consequence, selected donor and exact pinned source, changed surface, expected behavior, automated gate results, before/after screenshots, human review evidence, observed first-time task results, exact source/deploy receipts, and **APPROVED / HOLD** status. `APPROVED` is reserved for independently observed human and live acceptance; never automatically returned by the scripts.
