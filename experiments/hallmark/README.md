@@ -1,0 +1,28 @@
+# Hallmark + Impeccable controlled comparison (research only)
+
+These are deliberately authored, synthetic fixtures, not customer sites, source-port code, or a new production interface. The experiment is not automatically run by the MCP or release gate and has no authority to approve a design. Existing Playwright/axe and staging tasks remain authoritative.
+
+## Inputs and reproducibility
+
+- Interface Lab baseline: main 9c1f6c9182ba65d63e935cf72f966a7c15597da3 (existing adapters).
+- Hallmark MIT source: https://github.com/Nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92. Review the pinned LICENSE and source; checkout exact commit in a separate directory. The static pilot verifies both the commit and the actual lint script Git blob before executing it.
+- Impeccable Apache-2.0 comparator: https://github.com/pbakaus/impeccable/tree/c3bb418ee38ee49a6b999b7752c1368f3123a2bd. The M1 pilot used npm impeccable@4.8.0 and @impeccable/cli-darwin-arm64@0.1.18, with the binary SHA-256 verified against the pinned engine-checksums.txt (543ee2f72036ad185dc9991ac3ba86b74d91f988f3d497776a088b8b65c8a9e1). The registry did not expose gitHead; binary identity is bound by that checksum. Never invoke install/live Apply or bypass permissions. No dependency is added to the root package.
+- Node 22.23.3, Chrome 158.0.8127.88, isolated puppeteer-core@25.19.0, existing Playwright 1.65.1 Chromium 159.0.8154.6. Install dependencies only into an explicitly approved scratch workspace; no global install.
+
+From repository root, with trusted local donor checkout and verified macOS arm64 binary paths:
+
+    HALLMARK_CHECKOUT=/absolute/trusted/hallmark IMPECCABLE_BIN=/absolute/verified/impeccable node --test experiments/hallmark/static-pilot.mjs
+
+With existing project dependencies and Chromium installed in an isolated browser cache (or an existing operator-managed cache):
+
+    PLAYWRIGHT_BROWSERS_PATH=/absolute/operator-cache node --test experiments/hallmark/browser-pilot.mjs
+
+The second command launches only loopback fixture URLs, verifies 51 screenshot hashes and three flow screenshot hashes, and confirms an unchanged form's broken backend is caught by the existing staging-task adapter. It cannot certify human usability.
+
+For upstream renderer tests, set HALLMARK_TEST_PUPPETEER to the isolated package's resolved entry point and HALLMARK_TEST_CHROME to the approved Chrome executable; invoke the upstream tests by explicit filename. For sloplint --render use HALLMARK_PUPPETEER pointing at that isolated package root and CHROME_PATH; run on disposable copies of the three fixtures only (renderer writes .hallmark/screenshots). Never run the donor browser against arbitrary user-supplied URLs or authenticated pages.
+
+## Interpretation
+
+Raw Hallmark grades are donor vocabulary, not SMAT release outcomes. Tool-specific stamp, pure-color and generic style rules may be irrelevant to a real locked brand. A syntactic overflow guard is not proof of actual overflow. Impeccable flags the repaired fixture's cream palette even though Hallmark's initial planted findings were removed; a second detector supplies context, not automatic taste approval. A clean accessibility scan does not demonstrate design originality, customer comprehension, or successful action outcomes.
+
+See ../../docs/HALLMARK-V2-ADOPTION-20261128.md and the comparison receipt for findings, limitations and remaining research gates. This is an executable research pilot only; it does not register a new tool or change production behavior.
