@@ -40,6 +40,10 @@ When redesigning, explicitly select polish, restyle, or full composition change.
 
 Hallmark v2 is an MIT source-pinned research candidate. The M1 pilot passed all 33 upstream tests, including renderer tests, and detected generic design patterns and removed links/fields. The opt-in local scanner is in experiments/hallmark/scan-local.mjs; it is not a hosted or installed MCP tool. Do not automatically run the donor installer, pass untrusted paths or URLs, or treat its exit code as release proof. Do not adopt a new photo/font/theme asset without its own rights review. See the project research note `docs/HALLMARK-V2-ADOPTION-20261128.md` for the pin, limits and proposed runtime acceptance matrix. Existing gates remain authoritative.
 
+## First-value action check (local experiment)
+
+Name the intended primary action before comparing designs. At the original scroll position, check whether its uniquely identified accessible control lies within the first viewport at every sampled size; Playwright visibility alone is insufficient. Record target dimensions, focus indication and the independently tested destination. Use the optional action-witness helper under experiments/hallmark/ when available. Keep old navigation distinct from new primary-action evidence, and label geometric visibility as such (not unobstructed clickability or human comprehension). Preserve protected facts and routes. CashCrop dogfood showed why: an equally clean static lint result hid a 320x568 regression until the viewport witness was measured.
+
 ## Minimum decision output
 
 Produce a compact, traceable ledger with: **customer task**, observed baseline, failure severity, user/business consequence, selected donor and exact pinned source, changed surface, expected behavior, automated gate results, before/after screenshots, human review evidence, observed first-time task results, exact source/deploy receipts, and **APPROVED / HOLD** status. `APPROVED` is reserved for independently observed human and live acceptance; never automatically returned by the scripts.

@@ -40,3 +40,13 @@ Node's permission model is a trusted-code guardrail, not a sandbox for malicious
     HALLMARK_CHECKOUT=/absolute/trusted/hallmark node --test experiments/hallmark/contained-pilot.mjs
 
 The dedicated containment regression tests require the actual pinned donor. The CashCrop comparison is documented in cashcrop-dogfood-receipt.json; product source and candidate are not included in this repository or deployed.
+
+## Learn from real redesigns: first-viewport action witness
+
+CashCrop PR #287 is a real product-source dogfood: baseline -> candidate v1 -> corrected v2. Both candidates had three raw Hallmark FAIL findings, but v1's intended primary action was below the fold on a 320x568 phone. The final revision restored its geometric first-viewport presence across all 17 sampled sizes. The original navigation action was already in the first viewport; the final primary target is larger (52 vs 28 CSS px). Existing section text, structured data, original link destinations, and keyboard Enter to the onboarding anchor were verified.
+
+Use action-witness.mjs with an existing Playwright page before any interaction that scrolls it, specifying the exact accessible role/name for the intended primary action. IN_FIRST_VIEWPORT means geometric containment of a visible locator, not unobstructed hit testing or human notice. Missing or ambiguous controls return HOLD. Always check the actual destination separately. Do not replace the existing release gate or expose this experimental helper as a hosted service.
+
+    node --test experiments/hallmark/action-witness-pilot.mjs
+
+See cashcrop-first-value-receipt.json for exact source identities and measured results.
