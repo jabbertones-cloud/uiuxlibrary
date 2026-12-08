@@ -1,0 +1,73 @@
+FICTIONAL REVIEW SAMPLE. NOT FOR FILING OR SENDING.
+No customer selection, source certification or factual confirmation.
+
+DRAFT - NOT FILED
+USIPE is not a law firm. This draft is general information about a public record and a template response document; it is not legal advice, does not create an attorney-client relationship, and must be reviewed by the applicant (and, if the applicant chooses, the applicant's own counsel) before any use or filing.
+
+
+IN THE UNITED STATES PATENT AND TRADEMARK OFFICE
+BEFORE THE TRADEMARK TRIAL AND APPEAL BOARD
+
+[SAMPLE OPPOSER],
+    Opposer,
+v.                                              Opposition No. [PROCEEDING NUMBER]
+[SAMPLE APPLICANT],                       Application Serial No. [APPLICATION SERIAL]
+    Applicant.                                  Mark: [SAMPLE MARK]
+
+APPLICANT [SAMPLE APPLICANT]'S ANSWER TO NOTICE OF OPPOSITION
+
+Applicant [SAMPLE APPLICANT] ("Applicant"), by and through its undersigned [___] and authorized representative appearing without counsel pursuant to 37 C.F.R. Sec. 11.14(e) and TBMP Sec. 114.01 [confirm representative status before filing], answers the Notice of Opposition filed by Opposer [SAMPLE OPPOSER] ("Opposer") as follows:
+
+RESPONSES TO NUMBERED ALLEGATIONS
+
+1. Answering Paragraph 1 of the Notice of Opposition, [COMPLAINT TEXT UNVERIFIED: read the actual paragraph and enter your response. No response has been selected.]
+
+2. Answering Paragraph 2 of the Notice of Opposition, [APPLICANT RESPONSE REQUIRED: select and complete an admission, denial, or statement of insufficient knowledge concerning the bona fide intent, use or abandonment allegation. Verify the facts from your own records before filing.]
+
+[DRAFT NOTE: the complaint-paragraph extractor did not return paragraph(s) 1 (text interrupted by exhibits/images in the filed pleading). The response(s) above for those paragraph(s) are intentionally unresolved; verify them against the filed complaint before use.]
+
+APPLICANT'S DEFENSES AND GROUNDS FOR DENIAL
+
+Applicant asserts the following substantive grounds and defenses in support of registration:
+
+FIRST DEFENSE: DISSIMILARITY OF THE MARKS IN THEIR COMMERCIAL ENTIRETIES
+Pursuant to the anti-dissection rule of In re National Data Corp., 753 F.2d 1056, 1058 (Fed. Cir. 1985), marks must be compared in their entireties rather than dissected into component parts. Under the first factor of In re E. I. du Pont de Nemours & Co., 476 F.2d 1357, 1361 (C.C.P.A. 1973), and In re Viterra Inc., 671 F.3d 1358, 1362 (Fed. Cir. 2012) (verbal elements are typically the dominant source-identifying feature of composite marks), Applicant asserts that the differences between the marks in sound, appearance, meaning, and overall commercial impression preclude a likelihood of confusion. Applicant-specific comparison facts: [___] (to be completed from the applicant's own record; no comparison fact is asserted in this template).
+
+SECOND DEFENSE: NARROW SCOPE OF PROTECTION IN A CROWDED FIELD
+To the extent Opposer asserts broad rights over common elements of its asserted mark, Applicant contends that the asserted mark is entitled only to a scope of protection commensurate with its distinctiveness in a crowded field. Under Juice Generation, Inc. v. GS Enterprises LLC, 794 F.3d 1334, 1338-40 (Fed. Cir. 2015), and Jack Wolfskin Ausrustung Fur Draussen GmbH v. New Millennium Sports, S.L.U., 797 F.3d 1363, 1373-74 (Fed. Cir. 2015), evidence of third-party use of similar elements is relevant to show that consumers look to specific differences to distinguish source. Subject to the development of the evidentiary record, Applicant asserts that its mark differs sufficiently from each of Opposer's asserted marks to avoid conflict.
+
+THIRD DEFENSE: PROPORTIONAL CONSUMER CARE AND CONTEXT
+The relevant consumer purchasing the goods identified in the application encounters them under circumstances involving deliberate aesthetic and brand selection. While under In re i.am.symbolic, llc, 866 F.3d 1315, 1322 (Fed. Cir. 2017), the Board evaluates the goods as identified in the application, the marketplace reality of the respective marks as whole commercial units precludes an assumption that consumers will mistakenly attribute source across distinct commercial presentations.
+
+RESERVATION: Applicant reserves the right to amend this Answer and to assert such additional defenses as may become available or apparent during discovery and trial.
+
+PRAYER FOR RELIEF
+
+WHEREFORE, Applicant respectfully requests that the Trademark Trial and Appeal Board:
+1. Dismiss Opposer's Notice of Opposition in its entirety, with prejudice;
+2. Deny each and every form of relief requested by Opposer;
+3. Overrule each ground for opposition asserted under [___];
+4. Direct that Application Serial No. [APPLICATION SERIAL] proceed to registration on the Principal Register; and
+5. Grant Applicant such other and further relief as the Board deems just and proper.
+
+Dated: [DATE TO CONFIRM]
+
+Respectfully submitted,
+
+[SAMPLE APPLICANT]
+
+By: ____________________________________
+Name: [NAME OF SIGNER]
+Title: [MANAGING MEMBER / OFFICER / COUNSEL]
+Address: [OFFICIAL APPLICANT ADDRESS]
+Email: [CORRESPONDENCE EMAIL OF RECORD]
+
+CERTIFICATE OF SERVICE
+I hereby certify that a true and complete copy of the foregoing APPLICANT'S ANSWER TO NOTICE OF OPPOSITION was served upon counsel for Opposer, [SAMPLE OPPOSER], by email on [ACTUAL SERVICE DATE], addressed as follows:
+
+[COUNSEL NAME]
+[COUNSEL FIRM]
+Email: [COUNSEL EMAIL]
+
+Signature: ______________________________
+Date: [ACTUAL SERVICE DATE]

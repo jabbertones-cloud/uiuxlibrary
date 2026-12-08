@@ -1,0 +1,58 @@
+FICTIONAL REVIEW SAMPLE. NOT FOR FILING OR SENDING.
+No customer selection, source certification or factual confirmation.
+
+DRAFT FOR REVIEW — COMPLETE AND VERIFY BEFORE FILING
+
+IN THE UNITED STATES PATENT AND TRADEMARK OFFICE
+BEFORE THE TRADEMARK TRIAL AND APPEAL BOARD
+
+[SAMPLE OPPOSER],
+    Opposer,
+v.                                              Opposition No. [PROCEEDING NUMBER]
+[SAMPLE APPLICANT],                       Application Serial No. [APPLICATION SERIAL]
+    Applicant.                                  Mark: [SAMPLE MARK]
+
+APPLICANT'S MOTION TO AMEND IDENTIFICATION OF GOODS AND SERVICES
+PURSUANT TO 37 C.F.R. § 2.133 AND TBMP § 514
+
+Applicant [SAMPLE APPLICANT] ("Applicant"), appearing pro se, respectfully moves the Trademark Trial and Appeal Board pursuant to 37 C.F.R. § 2.133 and TBMP § 514 for entry of an order amending and restricting the identification of goods and services in Application Serial No. [APPLICATION SERIAL].
+
+I. CURRENT IDENTIFICATION
+Application Serial No. [APPLICATION SERIAL] for the mark [SAMPLE MARK] currently identifies the following goods/services in International Class(es) [Class]:
+    "[GOODS AND SERVICES FROM RECORD]"
+
+II. PROPOSED AMENDED IDENTIFICATION
+Applicant moves to restrict and narrow the identification of goods/services to read as follows:
+    "[INSERT REVIEWED NARROWED SPECIFICATION; MUST NOT EXPAND ORIGINAL SCOPE]"
+
+III. LEGAL STANDARD AND GROUNDS FOR AMENDMENT
+1. Under 37 C.F.R. § 2.133(a), an application involved in an opposition may be amended with the consent of the other party and the approval of the Board, or upon motion granted by the Board.
+2. Under Trademark Rule 2.71(a) and TBMP § 514.01, an amendment that limits, narrows, or clarifies the identification without expanding the scope of the original application may be permitted; Board approval is required.
+3. [INSERT FACTUAL BASIS FOR THE PROPOSED RESTRICTION; DO NOT ASSERT THAT IT ELIMINATES OVERLAP OR RESOLVES CONFUSION WITHOUT SUPPORT.]
+
+[CONSENT STATUS: INSERT VERIFIED WRITTEN CONSENT OR STATE THAT CONSENT HAS NOT BEEN OBTAINED; DO NOT PRESUME WITHDRAWAL.]
+
+Under TBMP § 514.03, the Board generally defers determination of a timely, pretrial unconsented substantive amendment until final decision or disposition on summary judgment. The Board has discretion, and exceptions may apply.
+
+WHEREFORE, Applicant respectfully requests that the Board grant this motion, enter the amended identification of goods and services of record, and remand the application to the trademark examining attorney or direct such further proceedings as appropriate.
+
+Dated: [ACTUAL SIGNATURE DATE; draft generated December 1, 2026]
+
+Respectfully submitted,
+[SAMPLE APPLICANT]
+
+By: ____________________________________
+Name: [NAME OF REPRESENTATIVE]
+Title: [OWNER / OFFICER / MANAGING MEMBER]
+Applicant, pro se
+Address: [APPLICANT OFFICIAL ADDRESS]
+Email: [APPLICANT EMAIL]
+
+CERTIFICATE OF SERVICE
+I hereby certify that a true and complete copy of the foregoing APPLICANT'S MOTION TO AMEND IDENTIFICATION OF GOODS AND SERVICES was served upon counsel for Opposer by email on [ACTUAL SERVICE DATE], addressed as follows:
+[COUNSEL NAME]
+[COUNSEL FIRM]
+Email: [COUNSEL EMAIL]
+
+Signature: ______________________________
+Date: [ACTUAL SERVICE DATE]
